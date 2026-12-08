@@ -1,0 +1,25 @@
+MESSAGE 1
+- Tool used: ChatGPT
+- Original prompt: write me an email for my boss
+- Result: It aske me for more details about the topic, and what I specifically wanted to say.
+- Improved prompt: [First, I provided ChatGPT with full context about my character and my current situation from the documentation, then I sent this prompt]: "Help me write an email to my boss, Marek, asking how Lumio's move to Magrathea will work (exact date and time, what everyone has to prepare, what is covered…). Be professional."
+- Result: It generated a clear, professional, and ready-to-send email addressed to Marek that directly asked all the specific logistical questions about the Magrathea relocation.
+- What made the difference: Giving the AI background context about my character first and the exact details needed, allowed it to generate a tailored and professional email instead of a generic template.
+
+
+MESSAGE 2
+- Tool used: ChatGPT
+- Original prompt: dinner idea
+- Result: It suggested a random single recipe (Creamy Chicken & Vegetable Pasta) without knowing how many people I was cooking for, my schedule, or any household constraints.
+- Improved prompt: [First, I provided ChatGPT with full context about my character and my current situation from the documentation, then I sent this prompt]: "Give me a dinner idea for my household of 4, including 2 children, that is quick to make between two moving boxes."
+- Result: It suggested a practical, kid-friendly one-pot chicken and vegetable pasta that takes 30 minutes, minimizes cleanup, and even included a helpful tip about using disposable plates during the move.
+- What made the difference: Specifying the household size, the presence of children, and the time and kitchen constraints of moving day allowed the AI to recommend a realistic, low-cleanup recipe instead of a random guess.
+
+
+MESSAGE 3
+- Tool used: ChatGPT
+- Original prompt: explain pensions
+- Result: It gave a general definition of pensions along with bullet points on why people need them, without tailoring the tone or framing it for a specific audience.
+- Improved prompt: [First, I provided ChatGPT with full context about my character and my current situation from the documentation, then I sent this prompt]: "Please I need to explain pensions simply to my 9-year-old, who is asking me why their grandmother doesn't work anymore."
+- Result: It wrote a warm, child-friendly script directly addressing a 9-year-old about their grandmother's retirement, using a relatable pocket-money saving analogy.
+- What made the difference: Defining the target audience (a 9-year-old child) and the exact personal scenario (asking about their grandmother) transformed a general explanation into an age-appropriate, ready-to-use conversation script.
